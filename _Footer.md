@@ -1,1 +1,1 @@
-Contact us throgh info@radmap.tech
+Contact us through info@radmap.tech
